@@ -45,8 +45,8 @@
   <!-- Button that triggers the JavaScript function -->
   <button onclick="revealImage(); fadeText(); playAudio();">Yes.</button>
   <button onClick="revealImage(); fadeText(); playAudio();">YES BUT IN CAPS.</button>
-  <audio id="Audio" src="you_got_she_mail.mp3">
-  </audio>
+  <!-- The hidden audio element -->
+  <audio id="myAudio" src="you_got_she_mail.mp3"></audio>
   <!-- The hidden image -->
   <br>
   <img id="myImage" src="JARED!!!1.png" style="width: 300px; height: 400px;" alt="Description of the image" class="center-img">
@@ -63,7 +63,8 @@
         console.log('Action 2')
         }
     function playAudio() {
-      var audio = document.getElementById("Audio").play();
+      const audio = document.getElementById("myAudio").play();
+      audio.currentTime = 0; //Rewinds to the start if clicked repeatedly
       console.log('Action 3')
     }
   </script>
