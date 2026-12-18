@@ -43,8 +43,10 @@
    <p class="info">The sassiest being in all of the galaxies?</p>
 </div>
   <!-- Button that triggers the JavaScript function -->
-  <button onclick="revealImage(); fadeText()">Yes.</button>
-  <button onClick="revealImage(); fadeText()">YES BUT IN CAPS.</button>
+  <button onclick="revealImage(); fadeText(); playAudio();">Yes.</button>
+  <button onClick="revealImage(); fadeText(); playAudio();">YES BUT IN CAPS.</button>
+  <audio id="Audio" src="you_got_she_mail.mp3">
+  </audio>
   <!-- The hidden image -->
   <br>
   <img id="myImage" src="JARED!!!1.png" style="width: 300px; height: 400px;" alt="Description of the image" class="center-img">
@@ -60,6 +62,10 @@
         document.getElementById("fadeTarget").classList.toggle("show")
         console.log('Action 2')
         }
+    function playAudio() {
+      var audio = document.getElementById("Audio").play();
+      console.log('Action 3')
+    }
   </script>
 </body>
 </html>
